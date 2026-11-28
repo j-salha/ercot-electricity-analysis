@@ -83,3 +83,11 @@ Key preparation steps included:
 ## Technologies
 
 Python | pandas | NumPy | statsmodels | SQLite | SQL | Tableau Public | Econometrics | Data Visualization
+
+## Data Sources
+
+Electricity demand data obtained from [ERCOT – Historical Hourly Load Data](https://www.ercot.com/gridinfo/load/load_hist).
+
+Wholesale electricity price data obtained from [ERCOT – Settlement Point Prices](https://www.ercot.com/mp/data-products/data-product-details?id=NP6-785-ER).
+
+Weather data obtained from [NOAA – Global Historical Climatology Network Hourly (GHCNh)](https://www.ncei.noaa.gov/products/land-based-station/global-hourly).
